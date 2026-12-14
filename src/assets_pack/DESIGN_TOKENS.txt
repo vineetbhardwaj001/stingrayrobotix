@@ -1,0 +1,22 @@
+STINGRAY ROBOTIX — DESIGN TOKENS & ASSET MANIFEST
+=================================================
+COLORS:
+- Industrial Signal Yellow : #F4C81A
+- Deep Naval Obsidian      : #070C10
+- Deep Ocean Teal          : #0B2535
+- Ice Blueprint Surface    : #E8ECEF
+- Telemetry Cyan           : #39D3E6
+- Biofouling Drag Red      : #E6482E
+
+TYPOGRAPHY:
+- Display Headlines        : Anton / Space Grotesk ExtraBold
+- UI Body Copy             : Inter (400, 500, 600)
+- Technical HUD & Specs    : JetBrains Mono (400, 600, 700)
+
+INCLUDED FILES:
+- images_transparent_png/01_hero_yellow_crawler_rov_transparent.png
+- images_transparent_png/02_cavitation_4nozzle_manifold_transparent.png
+- images_transparent_png/03_isometric_crawler_cutaway_transparent.png
+- images_transparent_png/04_working_class_deepsea_rov_transparent.png
+- backgrounds/01_underwater_ship_hull_bg.jpg
+- icons_svg/ (13 transparent SVG logos, 8 feature icons, ship wireframe, hazard stripe)

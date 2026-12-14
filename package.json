@@ -1,0 +1,26 @@
+{
+  "name": "stingrayrobotix",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/vineetbhardwaj001/stingrayrobotix/issues"
+  },
+  "homepage": "https://github.com/vineetbhardwaj001/stingrayrobotix#readme",
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.3"
+  }
+}

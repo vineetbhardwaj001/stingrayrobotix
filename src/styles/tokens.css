@@ -1,0 +1,29 @@
+:root {
+  /* Core Brand Tokens */
+  --yellow: #f4c81a;
+  --yellow-glow: rgba(244, 200, 26, 0.35);
+  --obsidian: #070c10;
+  --obsidian-deep: #05080b;
+  --naval-card: #0a1015;
+  --ocean-teal: #0b2535;
+  --ice-surface: #e8ecef;
+  --ice-card: #eef1f4;
+  --cyan: #39d3e6;
+  --cyan-glow: rgba(57, 211, 230, 0.35);
+  --drag-red: #e6482e;
+  --ink-dark: #0f172a;
+  --ink-muted: #475569;
+  --border-light: rgba(15, 23, 42, 0.16);
+  --border-dark: rgba(255, 255, 255, 0.12);
+  --border-cyan: rgba(57, 211, 230, 0.22);
+
+  /* Typography */
+  --font-display: 'Anton', 'Space Grotesk', sans-serif;
+  --font-heading: 'Space Grotesk', 'Inter', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Motion */
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}
